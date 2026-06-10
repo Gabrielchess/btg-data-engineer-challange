@@ -1,5 +1,0 @@
-aws_region            = "sa-east-1"
-environment           = "prod"
-data_lake_bucket      = "ans-health-pipeline-prod"
-athena_results_bucket = "ans-health-pipeline-prod"
-pipeline_cron         = "cron(0 8 10 * ? *)"
